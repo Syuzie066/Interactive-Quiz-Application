@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<div class="floating-marks">
+  <span class="question-mark" style="top:5%; left:10%; font-size:45px;">?</span>
+  <span class="question-mark" style="top:12%; left:80%; font-size:65px;">?</span>
+  <span class="question-mark" style="top:20%; left:40%; font-size:55px;">?</span>
+  <span class="question-mark" style="top:25%; left:70%; font-size:40px;">?</span>
+  <span class="question-mark" style="top:35%; left:15%; font-size:70px;">?</span>
+  <span class="question-mark" style="top:40%; left:55%; font-size:50px;">?</span>
+  <span class="question-mark" style="top:50%; left:85%; font-size:60px;">?</span>
+  <span class="question-mark" style="top:58%; left:25%; font-size:45px;">?</span>
+  <span class="question-mark" style="top:62%; left:65%; font-size:75px;">?</span>
+  <span class="question-mark" style="top:70%; left:35%; font-size:55px;">?</span>
+  <span class="question-mark" style="top:75%; left:5%; font-size:40px;">?</span>
+  <span class="question-mark" style="top:78%; left:80%; font-size:60px;">?</span>
+  <span class="question-mark" style="top:82%; left:50%; font-size:50px;">?</span>
+  <span class="question-mark" style="top:88%; left:25%; font-size:45px;">?</span>
+  <span class="question-mark" style="top:90%; left:65%; font-size:70px;">?</span>
+  <span class="question-mark" style="top:95%; left:40%; font-size:55px;">?</span>
+</div>
+
+<body>
+  <div class="quiz-wrapper">
+    <div class="quiz-card" id="quiz-card">
+      <h1 class="quiz-title">🧠 Interactive Quiz</h1>
+      <div class="question-box" id="question-box">
+        <h2 id="question-text"></h2>
+        <div class="answers" id="answers"></div>
+      </div>
+      <button id="next-btn" class="btn hidden">Next ➜</button>
+    </div>
+
+    <div class="result-card hidden" id="result-card">
+      <h2>Quiz Completed!</h2>
+      <p>Your Score: <span id="score"></span>/<span id="total"></span></p>
+      <button id="restart-btn" class="btn">Try Again 🔁</button>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
+
+
